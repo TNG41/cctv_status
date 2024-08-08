@@ -123,8 +123,7 @@ def check_all_cameras():
                     status[camera_key]['rtsp'] = rtsp
                     
 
-                #if status[camera_key]['status'] != conf[camera_key]['status']:
-                    
+                if status[camera_key]['status'] != conf[camera_key]['status']:
                     send_line_notify(f"🔥Camera {channel} on NVR {nvr_n} is offline🔥")
 
                     
