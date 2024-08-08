@@ -1,0 +1,602 @@
+{
+    "Section_ปรับสภาพน้ำ_Channel_2": {
+        "status": "Online",
+        "left": "1968.37px",
+        "top": "349.992px",
+        "rtsp": "rtsp://admin:p@ssw0rd@bangyikhan.ddns.net:1030/Streaming/channels/201"
+    },
+    "Section_ปรับสภาพน้ำ_Channel_3": {
+        "status": "Online",
+        "left": "1954.16px",
+        "top": "346.992px",
+        "rtsp": "rtsp://admin:p@ssw0rd@bangyikhan.ddns.net:1030/Streaming/channels/301"
+    },
+    "Section_ปรับสภาพน้ำ_Channel_7": {
+        "status": "Offline",
+        "left": "1528.43px",
+        "top": "358.477px",
+        "rtsp": "rtsp://admin:p@ssw0rd@bangyikhan.ddns.net:1030/Streaming/channels/701"
+    },
+    "Section_ปรับสภาพน้ำ_Channel_10": {
+        "status": "Online",
+        "left": "1272.71px",
+        "top": "337.992px",
+        "rtsp": "rtsp://admin:p@ssw0rd@bangyikhan.ddns.net:1030/Streaming/channels/1001"
+    },
+    "Section_ปรับสภาพน้ำ_Channel_11": {
+        "status": "Online",
+        "left": "1271.51px",
+        "top": "320.992px",
+        "rtsp": "rtsp://admin:p@ssw0rd@bangyikhan.ddns.net:1030/Streaming/channels/1101"
+    },
+    "Section_ปรุง_Channel_1": {
+        "status": "Offline",
+        "left": "214.258px",
+        "top": "11.9531px",
+        "rtsp": "rtsp://admin:p@ssw0rd@bangyikhan.ddns.net:1032/Streaming/channels/101"
+    },
+    "Section_ปรุง_Channel_2": {
+        "status": "Online",
+        "left": "1475.55px",
+        "top": "518.492px",
+        "rtsp": "rtsp://admin:p@ssw0rd@bangyikhan.ddns.net:1032/Streaming/channels/201"
+    },
+    "Section_ปรุง_Channel_3": {
+        "status": "Online",
+        "left": "1494.35px",
+        "top": "519.492px",
+        "rtsp": "rtsp://admin:p@ssw0rd@bangyikhan.ddns.net:1032/Streaming/channels/301"
+    },
+    "Section_ปรุง_Channel_4": {
+        "status": "Online",
+        "left": "1510.62px",
+        "top": "461.992px",
+        "rtsp": "rtsp://admin:p@ssw0rd@bangyikhan.ddns.net:1032/Streaming/channels/401"
+    },
+    "Section_ปรุง_Channel_5": {
+        "status": "Online",
+        "left": "1575.52px",
+        "top": "515.992px",
+        "rtsp": "rtsp://admin:p@ssw0rd@bangyikhan.ddns.net:1032/Streaming/channels/501"
+    },
+    "Section_ปรุง_Channel_6": {
+        "status": "Online",
+        "left": "1585.37px",
+        "top": "440.992px",
+        "rtsp": "rtsp://admin:p@ssw0rd@bangyikhan.ddns.net:1032/Streaming/channels/601"
+    },
+    "Section_ปรุง_Channel_7": {
+        "status": "Online",
+        "left": "1566.16px",
+        "top": "428.992px",
+        "rtsp": "rtsp://admin:p@ssw0rd@bangyikhan.ddns.net:1032/Streaming/channels/701"
+    },
+    "Section_ปรุง_Channel_8": {
+        "status": "Online",
+        "left": "1570.94px",
+        "top": "464.992px",
+        "rtsp": "rtsp://admin:p@ssw0rd@bangyikhan.ddns.net:1032/Streaming/channels/801"
+    },
+    "Section_ปรุง_Channel_9": {
+        "status": "Online",
+        "left": "1526.71px",
+        "top": "463.992px",
+        "rtsp": "rtsp://admin:p@ssw0rd@bangyikhan.ddns.net:1032/Streaming/channels/901"
+    },
+    "Section_ปรุง_Channel_10": {
+        "status": "Online",
+        "left": "1424.01px",
+        "top": "449.492px",
+        "rtsp": "rtsp://admin:p@ssw0rd@bangyikhan.ddns.net:1032/Streaming/channels/1001"
+    },
+    "Section_ปรุง_Channel_11": {
+        "status": "Online",
+        "left": "1542.28px",
+        "top": "427.992px",
+        "rtsp": "rtsp://admin:p@ssw0rd@bangyikhan.ddns.net:1032/Streaming/channels/1101"
+    },
+    "Section_ปรุง_Channel_12": {
+        "status": "Online",
+        "left": "1521.05px",
+        "top": "452.992px",
+        "rtsp": "rtsp://admin:p@ssw0rd@bangyikhan.ddns.net:1032/Streaming/channels/1201"
+    },
+    "Section_ปรุง_Channel_13": {
+        "status": "Offline",
+        "left": "291.359px",
+        "top": "42.5px",
+        "rtsp": "rtsp://admin:p@ssw0rd@bangyikhan.ddns.net:1032/Streaming/channels/1301"
+    },
+    "Section_ปรุง_Channel_14": {
+        "status": "Online",
+        "left": "1505.62px",
+        "top": "523.992px",
+        "rtsp": "rtsp://admin:p@ssw0rd@bangyikhan.ddns.net:1032/Streaming/channels/1401"
+    },
+    "Section_ปรุง_Channel_15": {
+        "status": "Online",
+        "left": "1513.52px",
+        "top": "547.992px",
+        "rtsp": "rtsp://admin:p@ssw0rd@bangyikhan.ddns.net:1032/Streaming/channels/1501"
+    },
+    "Section_ปรุง_Channel_16": {
+        "status": "Online",
+        "left": "1517.37px",
+        "top": "589.992px",
+        "rtsp": "rtsp://admin:p@ssw0rd@bangyikhan.ddns.net:1032/Streaming/channels/1601"
+    },
+    "Section_ท้ายไลน์_Channel_1": {
+        "status": "Online",
+        "left": "-100px",
+        "top": "-100px",
+        "rtsp": "rtsp://admin:p@ssw0rd@bangyikhan.ddns.net:1031/Streaming/channels/101"
+    },
+    "Section_ท้ายไลน์_Channel_2": {
+        "status": "Online",
+        "left": "-100px",
+        "top": "-100px",
+        "rtsp": "rtsp://admin:p@ssw0rd@bangyikhan.ddns.net:1031/Streaming/channels/201"
+    },
+    "Section_ท้ายไลน์_Channel_3": {
+        "status": "Online",
+        "left": "-100px",
+        "top": "-100px",
+        "rtsp": "rtsp://admin:p@ssw0rd@bangyikhan.ddns.net:1031/Streaming/channels/301"
+    },
+    "Section_ท้ายไลน์_Channel_4": {
+        "status": "Online",
+        "left": "-100px",
+        "top": "-100px",
+        "rtsp": "rtsp://admin:p@ssw0rd@bangyikhan.ddns.net:1031/Streaming/channels/401"
+    },
+    "Section_ท้ายไลน์_Channel_5": {
+        "status": "Online",
+        "left": "-100px",
+        "top": "-100px",
+        "rtsp": "rtsp://admin:p@ssw0rd@bangyikhan.ddns.net:1031/Streaming/channels/501"
+    },
+    "Section_ท้ายไลน์_Channel_6": {
+        "status": "Online",
+        "left": "-100px",
+        "top": "-100px",
+        "rtsp": "rtsp://admin:p@ssw0rd@bangyikhan.ddns.net:1031/Streaming/channels/601"
+    },
+    "Section_ท้ายไลน์_Channel_7": {
+        "status": "Online",
+        "left": "-100px",
+        "top": "-100px",
+        "rtsp": "rtsp://admin:p@ssw0rd@bangyikhan.ddns.net:1031/Streaming/channels/701"
+    },
+    "Section_ท้ายไลน์_Channel_8": {
+        "status": "Online",
+        "left": "-100px",
+        "top": "-100px",
+        "rtsp": "rtsp://admin:p@ssw0rd@bangyikhan.ddns.net:1031/Streaming/channels/801"
+    },
+    "Section_ท้ายไลน์_Channel_9": {
+        "status": "Online",
+        "left": "-100px",
+        "top": "-100px",
+        "rtsp": "rtsp://admin:p@ssw0rd@bangyikhan.ddns.net:1031/Streaming/channels/901"
+    },
+    "Section_ผลิตภัณฑ์_Channel_1": {
+        "status": "Online",
+        "left": "1615.21px",
+        "top": "440.833px",
+        "rtsp": "rtsp://admin:p@ssw0rd@bangyikhan.ddns.net:1034/Streaming/channels/101"
+    },
+    "Section_ผลิตภัณฑ์_Channel_2": {
+        "status": "Online",
+        "left": "1758px",
+        "top": "438.833px",
+        "rtsp": "rtsp://admin:p@ssw0rd@bangyikhan.ddns.net:1034/Streaming/channels/201"
+    },
+    "Section_ผลิตภัณฑ์_Channel_3": {
+        "status": "Online",
+        "left": "1686.77px",
+        "top": "425.833px",
+        "rtsp": "rtsp://admin:p@ssw0rd@bangyikhan.ddns.net:1034/Streaming/channels/301"
+    },
+    "Section_ผลิตภัณฑ์_Channel_4": {
+        "status": "Online",
+        "left": "1677.56px",
+        "top": "381.833px",
+        "rtsp": "rtsp://admin:p@ssw0rd@bangyikhan.ddns.net:1034/Streaming/channels/401"
+    },
+    "Section_ผลิตภัณฑ์_Channel_5": {
+        "status": "Online",
+        "left": "1656.33px",
+        "top": "363.833px",
+        "rtsp": "rtsp://admin:p@ssw0rd@bangyikhan.ddns.net:1034/Streaming/channels/501"
+    },
+    "Section_ผลิตภัณฑ์_Channel_7": {
+        "status": "Online",
+        "left": "1676.12px",
+        "top": "355.833px",
+        "rtsp": "rtsp://admin:p@ssw0rd@bangyikhan.ddns.net:1034/Streaming/channels/701"
+    },
+    "Section_ผลิตภัณฑ์_Channel_9": {
+        "status": "Online",
+        "left": "1655.23px",
+        "top": "324.167px",
+        "rtsp": "rtsp://admin:p@ssw0rd@bangyikhan.ddns.net:1034/Streaming/channels/901"
+    },
+    "Section_ผลิตภัณฑ์_Channel_10": {
+        "status": "Online",
+        "left": "1675.69px",
+        "top": "336.833px",
+        "rtsp": "rtsp://admin:p@ssw0rd@bangyikhan.ddns.net:1034/Streaming/channels/1001"
+    },
+    "Section_กลั่น_Channel_1": {
+        "status": "Online",
+        "left": "1459.46px",
+        "top": "449.833px",
+        "rtsp": "rtsp://admin:p@ssw0rd@bangyikhan.ddns.net:1035/Streaming/channels/101"
+    },
+    "Section_กลั่น_Channel_2": {
+        "status": "Online",
+        "left": "1466.33px",
+        "top": "477.833px",
+        "rtsp": "rtsp://admin:p@ssw0rd@bangyikhan.ddns.net:1035/Streaming/channels/201"
+    },
+    "Section_กลั่น_Channel_3": {
+        "status": "Online",
+        "left": "1452.54px",
+        "top": "477.167px",
+        "rtsp": "rtsp://admin:p@ssw0rd@bangyikhan.ddns.net:1035/Streaming/channels/301"
+    },
+    "Section_กลั่น_Channel_4": {
+        "status": "Online",
+        "left": "1428.16px",
+        "top": "340.992px",
+        "rtsp": "rtsp://admin:p@ssw0rd@bangyikhan.ddns.net:1035/Streaming/channels/401"
+    },
+    "Section_กลั่น_Channel_5": {
+        "status": "Online",
+        "left": "1409.94px",
+        "top": "342.992px",
+        "rtsp": "rtsp://admin:p@ssw0rd@bangyikhan.ddns.net:1035/Streaming/channels/501"
+    },
+    "Section_กลั่น_Channel_6": {
+        "status": "Online",
+        "left": "1412.2px",
+        "top": "369.469px",
+        "rtsp": "rtsp://admin:p@ssw0rd@bangyikhan.ddns.net:1035/Streaming/channels/601"
+    },
+    "Section_กลั่น_Channel_7": {
+        "status": "Online",
+        "left": "1423.98px",
+        "top": "397.461px",
+        "rtsp": "rtsp://admin:p@ssw0rd@bangyikhan.ddns.net:1035/Streaming/channels/701"
+    },
+    "Section_กลั่น_Channel_8": {
+        "status": "Online",
+        "left": "1390.27px",
+        "top": "386.977px",
+        "rtsp": "rtsp://admin:p@ssw0rd@bangyikhan.ddns.net:1035/Streaming/channels/801"
+    },
+    "Section_กลั่น_Channel_9": {
+        "status": "Online",
+        "left": "1408.02px",
+        "top": "397.953px",
+        "rtsp": "rtsp://admin:p@ssw0rd@bangyikhan.ddns.net:1035/Streaming/channels/901"
+    },
+    "Section_กลั่น_Channel_11": {
+        "status": "Online",
+        "left": "1404.34px",
+        "top": "384.477px",
+        "rtsp": "rtsp://admin:p@ssw0rd@bangyikhan.ddns.net:1035/Streaming/channels/1101"
+    },
+    "Section_กลั่น_Channel_12": {
+        "status": "Online",
+        "left": "1268.62px",
+        "top": "309.992px",
+        "rtsp": "rtsp://admin:p@ssw0rd@bangyikhan.ddns.net:1035/Streaming/channels/1201"
+    },
+    "Section_กลั่น_Channel_13": {
+        "status": "Offline",
+        "left": "1255.52px",
+        "top": "328.992px",
+        "rtsp": "rtsp://admin:p@ssw0rd@bangyikhan.ddns.net:1035/Streaming/channels/1301"
+    },
+    "Section_กลั่น_Channel_14": {
+        "status": "Online",
+        "left": "1267.37px",
+        "top": "290.992px",
+        "rtsp": "rtsp://admin:p@ssw0rd@bangyikhan.ddns.net:1035/Streaming/channels/1401"
+    },
+    "Section_หมักส่า_Channel_3": {
+        "status": "Online",
+        "left": "1236.16px",
+        "top": "352.992px",
+        "rtsp": "rtsp://admin:p@ssw0rd@bangyikhan.ddns.net:1036/Streaming/channels/301"
+    },
+    "Section_หมักส่า_Channel_4": {
+        "status": "Online",
+        "left": "1329.44px",
+        "top": "396.492px",
+        "rtsp": "rtsp://admin:p@ssw0rd@bangyikhan.ddns.net:1036/Streaming/channels/401"
+    },
+    "Section_หมักส่า_Channel_6": {
+        "status": "Online",
+        "left": "1378.71px",
+        "top": "374.992px",
+        "rtsp": "rtsp://admin:p@ssw0rd@bangyikhan.ddns.net:1036/Streaming/channels/601"
+    },
+    "Section_หมักส่า_Channel_7": {
+        "status": "Online",
+        "left": "1365.01px",
+        "top": "398.461px",
+        "rtsp": "rtsp://admin:p@ssw0rd@bangyikhan.ddns.net:1036/Streaming/channels/701"
+    },
+    "Section_หมักส่า_Channel_8": {
+        "status": "Online",
+        "left": "1378.78px",
+        "top": "351.492px",
+        "rtsp": "rtsp://admin:p@ssw0rd@bangyikhan.ddns.net:1036/Streaming/channels/801"
+    },
+    "Section_หมักส่า_Channel_10": {
+        "status": "Online",
+        "left": "1359.05px",
+        "top": "349.992px",
+        "rtsp": "rtsp://admin:p@ssw0rd@bangyikhan.ddns.net:1036/Streaming/channels/1001"
+    },
+    "Section_หมักส่า_Channel_11": {
+        "status": "Online",
+        "left": "1361.85px",
+        "top": "367.992px",
+        "rtsp": "rtsp://admin:p@ssw0rd@bangyikhan.ddns.net:1036/Streaming/channels/1101"
+    },
+    "Section_หมักส่า_Channel_12": {
+        "status": "Online",
+        "left": "1331.62px",
+        "top": "364.992px",
+        "rtsp": "rtsp://admin:p@ssw0rd@bangyikhan.ddns.net:1036/Streaming/channels/1201"
+    },
+    "Section_หมักส่า_Channel_13": {
+        "status": "Online",
+        "left": "1305.52px",
+        "top": "349.992px",
+        "rtsp": "rtsp://admin:p@ssw0rd@bangyikhan.ddns.net:1036/Streaming/channels/1301"
+    },
+    "Section_หมักส่า_Channel_14": {
+        "status": "Online",
+        "left": "1288.37px",
+        "top": "349.992px",
+        "rtsp": "rtsp://admin:p@ssw0rd@bangyikhan.ddns.net:1036/Streaming/channels/1401"
+    },
+    "Section_หมักส่า_Channel_15": {
+        "status": "Online",
+        "left": "1002.66px",
+        "top": "427.477px",
+        "rtsp": "rtsp://admin:p@ssw0rd@bangyikhan.ddns.net:1036/Streaming/channels/1501"
+    },
+    "Section_หมักส่า_Channel_16": {
+        "status": "Online",
+        "left": "1026.94px",
+        "top": "395.992px",
+        "rtsp": "rtsp://admin:p@ssw0rd@bangyikhan.ddns.net:1036/Streaming/channels/1601"
+    },
+    "Section_บรรจุ_Channel_1": {
+        "status": "Online",
+        "left": "-100px",
+        "top": "-100px",
+        "rtsp": "rtsp://admin:p@ssw0rd@bangyikhan.ddns.net:1037/Streaming/channels/101"
+    },
+    "Section_บรรจุ_Channel_2": {
+        "status": "Online",
+        "left": "-100px",
+        "top": "-100px",
+        "rtsp": "rtsp://admin:p@ssw0rd@bangyikhan.ddns.net:1037/Streaming/channels/201"
+    },
+    "Section_บรรจุ_Channel_3": {
+        "status": "Online",
+        "left": "-100px",
+        "top": "-100px",
+        "rtsp": "rtsp://admin:p@ssw0rd@bangyikhan.ddns.net:1037/Streaming/channels/301"
+    },
+    "Section_บรรจุ_Channel_4": {
+        "status": "Online",
+        "left": "-100px",
+        "top": "-100px",
+        "rtsp": "rtsp://admin:p@ssw0rd@bangyikhan.ddns.net:1037/Streaming/channels/401"
+    },
+    "Section_บรรจุ_Channel_5": {
+        "status": "Online",
+        "left": "-100px",
+        "top": "-100px",
+        "rtsp": "rtsp://admin:p@ssw0rd@bangyikhan.ddns.net:1037/Streaming/channels/501"
+    },
+    "Section_บรรจุ_Channel_6": {
+        "status": "Online",
+        "left": "-100px",
+        "top": "-100px",
+        "rtsp": "rtsp://admin:p@ssw0rd@bangyikhan.ddns.net:1037/Streaming/channels/601"
+    },
+    "Section_บรรจุ_Channel_7": {
+        "status": "Online",
+        "left": "-100px",
+        "top": "-100px",
+        "rtsp": "rtsp://admin:p@ssw0rd@bangyikhan.ddns.net:1037/Streaming/channels/701"
+    },
+    "Section_บรรจุ_Channel_8": {
+        "status": "Online",
+        "left": "-100px",
+        "top": "-100px",
+        "rtsp": "rtsp://admin:p@ssw0rd@bangyikhan.ddns.net:1037/Streaming/channels/801"
+    },
+    "Section_บรรจุ_Channel_9": {
+        "status": "Online",
+        "left": "-100px",
+        "top": "-100px",
+        "rtsp": "rtsp://admin:p@ssw0rd@bangyikhan.ddns.net:1037/Streaming/channels/901"
+    },
+    "Section_บรรจุ_Channel_10": {
+        "status": "Online",
+        "left": "-100px",
+        "top": "-100px",
+        "rtsp": "rtsp://admin:p@ssw0rd@bangyikhan.ddns.net:1037/Streaming/channels/1001"
+    },
+    "Section_บรรจุ_Channel_11": {
+        "status": "Online",
+        "left": "-100px",
+        "top": "-100px",
+        "rtsp": "rtsp://admin:p@ssw0rd@bangyikhan.ddns.net:1037/Streaming/channels/1101"
+    },
+    "Section_บรรจุ_Channel_12": {
+        "status": "Online",
+        "left": "-100px",
+        "top": "-100px",
+        "rtsp": "rtsp://admin:p@ssw0rd@bangyikhan.ddns.net:1037/Streaming/channels/1201"
+    },
+    "Section_บรรจุ_Channel_13": {
+        "status": "Online",
+        "left": "-100px",
+        "top": "-100px",
+        "rtsp": "rtsp://admin:p@ssw0rd@bangyikhan.ddns.net:1037/Streaming/channels/1301"
+    },
+    "Section_บรรจุ_Channel_14": {
+        "status": "Online",
+        "left": "-100px",
+        "top": "-100px",
+        "rtsp": "rtsp://admin:p@ssw0rd@bangyikhan.ddns.net:1037/Streaming/channels/1401"
+    },
+    "Section_บรรจุ_Channel_15": {
+        "status": "Online",
+        "left": "-100px",
+        "top": "-100px",
+        "rtsp": "rtsp://admin:p@ssw0rd@bangyikhan.ddns.net:1037/Streaming/channels/1501"
+    },
+    "Section_บรรจุ_Channel_16": {
+        "status": "Online",
+        "left": "-100px",
+        "top": "-100px",
+        "rtsp": "rtsp://admin:p@ssw0rd@bangyikhan.ddns.net:1037/Streaming/channels/1601"
+    },
+    "Section_ธุรการ_Channel_1": {
+        "status": "Online",
+        "left": "1023.81px",
+        "top": "449.313px",
+        "rtsp": "rtsp://admin:p@ssw0rd@bangyikhan.ddns.net:1038/Streaming/channels/101"
+    },
+    "Section_ธุรการ_Channel_2": {
+        "status": "Online",
+        "left": "1024.69px",
+        "top": "486.315px",
+        "rtsp": "rtsp://admin:p@ssw0rd@bangyikhan.ddns.net:1038/Streaming/channels/201"
+    },
+    "Section_ธุรการ_Channel_3": {
+        "status": "Online",
+        "left": "1024.81px",
+        "top": "467.651px",
+        "rtsp": "rtsp://admin:p@ssw0rd@bangyikhan.ddns.net:1038/Streaming/channels/301"
+    },
+    "Section_ธุรการ_Channel_5": {
+        "status": "Online",
+        "left": "1177.77px",
+        "top": "402.833px",
+        "rtsp": "rtsp://admin:p@ssw0rd@bangyikhan.ddns.net:1038/Streaming/channels/501"
+    },
+    "Section_ธุรการ_Channel_6": {
+        "status": "Online",
+        "left": "1159.54px",
+        "top": "435.812px",
+        "rtsp": "rtsp://admin:p@ssw0rd@bangyikhan.ddns.net:1038/Streaming/channels/601"
+    },
+    "Section_ธุรการ_Channel_7": {
+        "status": "Online",
+        "left": "1152.33px",
+        "top": "412.833px",
+        "rtsp": "rtsp://admin:p@ssw0rd@bangyikhan.ddns.net:1038/Streaming/channels/701"
+    },
+    "Section_ธุรการ_Channel_8": {
+        "status": "Online",
+        "left": "1193.46px",
+        "top": "403.167px",
+        "rtsp": "rtsp://admin:p@ssw0rd@bangyikhan.ddns.net:1038/Streaming/channels/801"
+    },
+    "Section_ธุรการ_Channel_10": {
+        "status": "Online",
+        "left": "1142.23px",
+        "top": "462.167px",
+        "rtsp": "rtsp://admin:p@ssw0rd@bangyikhan.ddns.net:1038/Streaming/channels/1001"
+    },
+    "Section_ธุรการ_Channel_11": {
+        "status": "Online",
+        "left": "1157.69px",
+        "top": "454.833px",
+        "rtsp": "rtsp://admin:p@ssw0rd@bangyikhan.ddns.net:1038/Streaming/channels/1101"
+    },
+    "Section_ธุรการ_Channel_12": {
+        "status": "Online",
+        "left": "1142.12px",
+        "top": "438.5px",
+        "rtsp": "rtsp://admin:p@ssw0rd@bangyikhan.ddns.net:1038/Streaming/channels/1201"
+    },
+    "Section_ธุรการ_Channel_13": {
+        "status": "Online",
+        "left": "1154.33px",
+        "top": "487.833px",
+        "rtsp": "rtsp://admin:p@ssw0rd@bangyikhan.ddns.net:1038/Streaming/channels/1301"
+    },
+    "Section_ธุรการ_Channel_14": {
+        "status": "Online",
+        "left": "1142.54px",
+        "top": "424.167px",
+        "rtsp": "rtsp://admin:p@ssw0rd@bangyikhan.ddns.net:1038/Streaming/channels/1401"
+    },
+    "Section_ธุรการ_Channel_15": {
+        "status": "Online",
+        "left": "1152px",
+        "top": "397.833px",
+        "rtsp": "rtsp://admin:p@ssw0rd@bangyikhan.ddns.net:1038/Streaming/channels/1501"
+    },
+    "Section_ธุรการ_Channel_16": {
+        "status": "Online",
+        "left": "1137.77px",
+        "top": "409.833px",
+        "rtsp": "rtsp://admin:p@ssw0rd@bangyikhan.ddns.net:1038/Streaming/channels/1601"
+    },
+    "Section_สิ่งแวดล้อม_Channel_2": {
+        "status": "Online",
+        "left": "1246.99px",
+        "top": "481.278px",
+        "rtsp": "rtsp://admin:p@ssw0rd@bangyikhan.ddns.net:1039/Streaming/channels/201"
+    },
+    "Section_สิ่งแวดล้อม_Channel_3": {
+        "status": "Online",
+        "left": "1264.11px",
+        "top": "480.611px",
+        "rtsp": "rtsp://admin:p@ssw0rd@bangyikhan.ddns.net:1039/Streaming/channels/301"
+    },
+    "Section_สิ่งแวดล้อม_Channel_8": {
+        "status": "Online",
+        "left": "1268.57px",
+        "top": "460.264px",
+        "rtsp": "rtsp://admin:p@ssw0rd@bangyikhan.ddns.net:1039/Streaming/channels/801"
+    },
+    "Section_สิ่งแวดล้อม_Channel_11": {
+        "status": "Online",
+        "left": "1518.9px",
+        "top": "610.833px",
+        "rtsp": "rtsp://admin:p@ssw0rd@bangyikhan.ddns.net:1039/Streaming/channels/1101"
+    },
+    "Section_สิ่งแวดล้อม_Channel_12": {
+        "status": "Online",
+        "left": "1562.69px",
+        "top": "542.833px",
+        "rtsp": "rtsp://admin:p@ssw0rd@bangyikhan.ddns.net:1039/Streaming/channels/1201"
+    },
+    "Section_สิ่งแวดล้อม_Channel_13": {
+        "status": "Online",
+        "left": "1612.46px",
+        "top": "600.833px",
+        "rtsp": "rtsp://admin:p@ssw0rd@bangyikhan.ddns.net:1039/Streaming/channels/1301"
+    },
+    "Section_สิ่งแวดล้อม_Channel_14": {
+        "status": "Online",
+        "left": "1628.67px",
+        "top": "567.167px",
+        "rtsp": "rtsp://admin:p@ssw0rd@bangyikhan.ddns.net:1039/Streaming/channels/1401"
+    }
+}

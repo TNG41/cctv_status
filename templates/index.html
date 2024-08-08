@@ -1,0 +1,809 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <script>
+      function autoRefresh() {
+        setTimeout(function () {
+          location.reload();
+        }, 590000); // 10 minutes in milliseconds
+      }
+
+      // Call the function when the page loads
+      function logCountdown() {
+        var remainingTime = 600; // 10 minutes in seconds
+        var countdownInterval = setInterval(function () {
+          // Clear the previous console log
+          console.clear();
+          remainingTime--;
+          console.log("Time remaining: " + remainingTime + " seconds");
+          if (remainingTime <= 0) {
+            clearInterval(countdownInterval);
+          }
+        }, 1000);
+      }
+
+      // Call the functions when the page loads
+      window.onload = function () {
+        autoRefresh();
+        logCountdown();
+      };
+    </script>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/static/css/style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css"
+    />
+    <title>CCTV Status</title>
+
+    <style>
+      body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background-color: #2c3338;
+        color: #fff;
+      }
+      
+      #container {
+        position: relative;
+        width: 2074px;
+        height: 960px;
+
+        border: 2px solid #fff;
+        overflow: hidden;
+      }
+
+      .box {
+        width: 12px;
+        height: 12px;
+        background-color: #5bfa56;
+        position: absolute;
+        cursor: grab;
+        user-select: none;
+        border: 2px solid #000000;
+        box-shadow: 0 0 10px #5bfa56, 0 0 20px #5bfa56, 0 0 30px #5bfa56;
+        border-radius: 25px;
+        color: #000;
+        font-size: 7px;
+        text-align: center;
+        padding: 0;
+        justify-content: center;
+        align-items: center;
+      }
+
+      @keyframes blink {
+        0% {
+          background-color: #ff0000;
+        }
+        50% {
+          background-color: #ff000079; /* Change to a different color if needed */
+        }
+        100% {
+          background-color: #ff0000;
+        }
+      }
+
+      @keyframes neonPurpleRunning {
+        0% {
+          background-color: rgba(128, 0, 128, 0.7); /* Neon Purple */
+          box-shadow: 0 0 10px rgba(128, 0, 128, 0.7);
+        }
+        25% {
+          background-color: rgba(148, 0, 211, 0.7); /* Violet */
+          box-shadow: 0 0 15px rgba(148, 0, 211, 0.7);
+        }
+        50% {
+          background-color: rgba(186, 85, 211, 0.7); /* Medium Orchid */
+          box-shadow: 0 0 20px rgba(186, 85, 211, 0.7);
+        }
+        75% {
+          background-color: rgba(153, 50, 204, 0.7); /* Dark Orchid */
+          box-shadow: 0 0 15px rgba(153, 50, 204, 0.7);
+        }
+        100% {
+          background-color: rgba(128, 0, 128, 0.7); /* Back to Neon Purple */
+          box-shadow: 0 0 10px rgba(128, 0, 128, 0.7);
+        }
+      }
+
+      button {
+        margin-bottom: 20px;
+        padding: 10px 20px;
+        font-size: 16px;
+        cursor: pointer;
+        border: 2px solid rgba(128, 0, 128, 0.7); /* Neon Purple border */
+        color: rgba(255, 255, 255, 0.9); /* Text color (white) */
+        border-radius: 5px; /* Rounded corners */
+        animation: neonPurpleRunning 3s linear infinite; /* Running neon purple animation */
+        transition: transform 0.3s; /* Smooth transition */
+      }
+
+      button:hover {
+        transform: scale(1.1); /* Slightly enlarge button on hover */
+      }
+
+      .locked {
+        cursor: not-allowed;
+      }
+    </style>
+  </head>
+  <body>
+    {% extends "base.html" %} {% block content %}
+
+    <div id="container">
+      <table>
+        <tbody>
+          {% for i in range(1, 200, 10) %}
+          <tr>
+            {% for c in range(0,10) %}
+            <td id="C{{ i + c }}">{{ i + c }}</td>
+
+            {% endfor %}
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+      <div
+        style="
+          background-image: url(/static/map.png);
+          background-position: right;
+          background-repeat: no-repeat;
+          background-attachment: scroll;
+          background-size: contain;
+          height: 860px;
+        "
+      ></div>
+      <div id="boxes-container">
+        {% for key, value in boxes.items() %}
+        <div
+          class="box"
+          id="box{{ loop.index }}"
+          data-content="{{ key }}"
+          title="{{loop.index }}. {{ key }}"
+          data-status="{{ value['status'] }}"
+          style="left: {{ value['left'] }}; top: {{ value['top'] }}; text-align: center;
+
+        {% if  value['status'] == 'Offline' %}
+        width: 12px;
+        height:12px;
+        background-color: #ff0000;
+        position: absolute;
+        cursor: grab;
+        user-select: none;
+        border: 2px solid #000000;
+        box-shadow: 0 0 10px #ff0000, 0 0 20px #ff0000, 0 0 30px #ff0000;
+        border-radius: 25px;
+        color: #000;
+        animation: blink 1s infinite;{%endif%}"
+        >
+          {{ loop.index }}
+        </div>
+
+        {% endfor %}
+      </div>
+    </div>
+    <div id="myModal" class="modal">
+      <div class="modal-content">
+        <div class="modal-header">
+          <span class="close">&times;</span>
+          <h2>Update Profile</h2>
+        </div>
+        <form action="{{ url_for('profile') }}" method="POST">
+          <div class="modal-body">
+            <span class="span1">New Username:</span>
+            <input
+              class="input1"
+              type="text"
+              id="new_username"
+              name="new_username"
+              value="{{session['username']}}"
+              required
+            />
+            <br /><br />
+            <span class="span1">New Password:</span>
+            <input
+              class="input1"
+              type="password"
+              id="new_password"
+              name="new_password"
+              required
+            />
+          </div>
+          <button id="none" type="submit">Save Changes</button>
+          <div class="modal-footer"></div>
+        </form>
+      </div>
+    </div>
+    <div id="myModal3" class="modal3" style="animation: fireBreath 1s infinite;">
+      <div class="modal-content2" style=" animation: fireBreath 1s infinite;">
+        <div class="modal-header">
+          <span class="close3">&times;</span>
+          <h2 style="color: #ff0000;
+          text-shadow: 0 0 5px #ff0000, 0 0 10px #ff0000, 0 0 20px #ff0000,
+            0 0 40px #ff0000;text-align: center ;">Reset</h2>
+        </div>
+        
+        
+          <button onclick="resetPositions()" style="width: 100%;;border: 2px solid rgba(255, 0, 0, 0.793);animation: fireBreath 1s infinite;" id="none" type="submit">OK</button>
+          </div>
+         
+          <div class="modal-footer"></div>
+
+      </div>
+    </div>
+    <div id="myModal2" class="modal2">
+      <div class="modal-content" style="width: fit-content; padding: 50px">
+        <span class="close2">&times;</span>
+        <div class="form-container">
+          <form
+            method="POST"
+            action="{{ url_for('add_camera') }}"
+            style="width: 259px; margin-right: 150px;"
+          >
+            <h1>Add Camera</h1>
+            <span class="span1">NVR</span>
+            <input
+              class="input1"
+              type="text"
+              id="name"
+              name="name"
+              required
+              style="width: 260px"
+            /><br />
+            <span class="span1">Port</span>
+            <input
+              class="input1"
+              type="text"
+              id="port"
+              name="port"
+              required
+              style="width: 260px"
+            /><br />
+            <span class="span1">Channel</span>
+            <input
+              class="input1"
+              type="text"
+              id="channel"
+              name="channel"
+              required
+              style="width: 260px"
+            /><br /><br />
+
+            <button type="submit">Add</button>
+          </form>
+          <form
+            method="POST"
+            action="{{ url_for('delete_camera') }}"
+            style="width: 280px; margin-right: 20px"
+          >
+            <h1>Delete Cameras</h1>
+            {% for cam in config %}
+            <input
+              type="checkbox"
+              name="cameras"
+              value="{{ cam.name }}_{{ cam.port }}_{{ cam.channel }}"
+              class="styled-checkbox"
+            />
+            {{ loop.index}}. NVR Sec.: {{ cam.name }}, Channel: {{ cam.channel }}<br />
+            {% endfor %}
+
+            <br /><br />
+
+            <button
+              type="submit"
+              
+            >
+              Delete Selected Cameras
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+    <div id="myModal4" class="modal4">
+      <div class="modal-content" style="width: 650px; padding: 50px">
+        <span class="close4">&times;</span>
+        <div class="form-container" >
+          <form
+            method="POST"
+            action="{{ url_for('submit_domain') }}"
+            style="width: 100%;"
+          >
+          <span class="span1" style="width: 50%;">New Domain:</span>
+          <input
+          class="input1" name="text" style="width: 100%;" placeholder="username:password@domain/IP">
+        <button type="submit">Submit</button>
+          </form>
+        </div>
+      </div>
+    </div>
+    <button
+      id="toggleButton"
+      style="left: 300px; top: 730px; position: absolute;width: 100px;"
+    >
+      Unlock
+    </button>
+    
+    <button
+      
+      style="left: 10px; top: 730px; position: absolute"
+      id="myBtn3"
+    >
+      Reset
+    </button>
+    
+    <div id="buttonContainer" class="button-container" style="left: 420px; top: 800px; position: absolute;"></div>
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        document.querySelectorAll(".box").forEach(function (box) {
+          // Check if the box's top position is -100px
+          if (box.style.top === "-100px") {
+            const boxId = parseInt(box.id.replace("box", ""));
+            const cell = document.getElementById(`C${boxId}`);
+            if (cell) {
+              const cellRect = cell.getBoundingClientRect();
+              const boxRect = box.getBoundingClientRect();
+              const containerRect = document
+                .getElementById("boxes-container")
+                .getBoundingClientRect();
+
+              // Calculate the position of the box relative to the table container
+              const left =
+                cellRect.left -
+                containerRect.left +
+                (cellRect.width - boxRect.width) / 2;
+              const top =
+                cellRect.top -
+                containerRect.top +
+                (cellRect.height - boxRect.height) / 2;
+
+              // Apply the calculated position
+              box.style.left = `${left}px`;
+              box.style.top = `${top + 860}px`;
+
+              // Set the title attribute of the cell
+            }
+          }
+        });
+      });
+      document.addEventListener("DOMContentLoaded", function () {
+        document.querySelectorAll(".box").forEach(function (box) {
+          const boxId = parseInt(box.id.replace("box", ""));
+          const cell = document.getElementById(`C${boxId}`);
+          cell.setAttribute("title", box.getAttribute("data-content"));
+        });
+      });
+
+      //
+      const container = document.getElementById("container");
+      const toggleButton = document.getElementById("toggleButton");
+
+      let isLocked = true; // Default to locked
+      let shiftX, shiftY;
+      let currentBox = null;
+      const boxSize = 20; // Box dimension
+      const gap = 3; // Gap between boxes
+
+      // Function to send updated data to the server
+      const sendData = async (data) => {
+        const response = await fetch("/update", {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+          },
+          body: JSON.stringify(data),
+        });
+        return response.json();
+      };
+
+      // Function to save the position of a box
+      const savePosition = async () => {
+        const boxes = Array.from(document.querySelectorAll(".box")).reduce(
+          (acc, box) => {
+            acc[box.dataset.content] = {
+              status: box.dataset.status,
+              left: box.style.left,
+              top: box.style.top,
+            };
+            return acc;
+          },
+          {}
+        );
+        await sendData(boxes);
+      };
+
+      // Function to add a new box at an offset position from existing boxes
+      const addNewBox = (id, content, status) => {
+        const box = document.createElement("div");
+        box.className = "box";
+        box.id = `box${id}`;
+        box.dataset.content = content;
+        box.dataset.status = status;
+        box.textContent = `${id} - ${content} - ${status}`;
+
+        // Calculate new position
+        const boxes = document.querySelectorAll(".box");
+        let left = 0;
+        let top = 0;
+        let placed = false;
+
+        if (boxes.length > 0) {
+          // Get the maximum row height to start a new row
+          const containerRect = container.getBoundingClientRect();
+          let lastRight = 0;
+          let lastBottom = 0;
+
+          boxes.forEach((b) => {
+            const rect = b.getBoundingClientRect();
+            if (parseInt(b.style.top) + boxSize > lastBottom) {
+              lastBottom = parseInt(b.style.top) + boxSize;
+            }
+            if (parseInt(b.style.left) + boxSize > lastRight) {
+              lastRight = parseInt(b.style.left) + boxSize;
+            }
+          });
+
+          left = lastRight + gap;
+          top = lastBottom;
+
+          if (left + boxSize > containerRect.width) {
+            left = 0;
+            top = lastBottom + boxSize + gap;
+          }
+
+          // Ensure new box does not overlap with existing boxes
+          while (!placed) {
+            placed = true;
+            boxes.forEach((b) => {
+              const bLeft = parseInt(b.style.left);
+              const bTop = parseInt(b.style.top);
+              if (
+                left < bLeft + boxSize + gap &&
+                left + boxSize > bLeft &&
+                top < bTop + boxSize + gap &&
+                top + boxSize > bTop
+              ) {
+                // Overlap detected, move to the next position
+                left += boxSize + gap;
+                if (left + boxSize > containerRect.width) {
+                  left = 0;
+                  top += boxSize + gap;
+                }
+                placed = false;
+              }
+            });
+          }
+        }
+
+        // Set position of the new box
+        box.style.left = `${left}px`;
+        box.style.top = `${top}px`;
+
+        // Append the new box to the container
+        container.appendChild(box);
+        container.appendChild(boxoffline);
+
+        // Add event listeners for the new box
+        box.addEventListener("mousedown", (e) => {
+          if (isLocked) return;
+          e.preventDefault();
+
+          currentBox = box;
+          const boxRect = box.getBoundingClientRect();
+          shiftX = e.clientX - boxRect.left;
+          shiftY = e.clientY - boxRect.top;
+
+          const moveAt = (pageX, pageY) => {
+            const containerRect = container.getBoundingClientRect();
+            const boxWidth = 20;
+            const boxHeight = 20;
+
+            // Calculate new position
+            let newLeft = pageX - shiftX;
+            let newTop = pageY - shiftY;
+
+            // Constrain box within container boundaries
+            newLeft = Math.max(
+              containerRect.left,
+              Math.min(containerRect.right - boxWidth, newLeft)
+            );
+            newTop = Math.max(
+              containerRect.top,
+              Math.min(containerRect.bottom - boxHeight, newTop)
+            );
+
+            // Adjust for container offset
+            newLeft -= containerRect.left;
+            newTop -= containerRect.top;
+
+            box.style.left = `${newLeft}px`;
+            box.style.top = `${newTop}px`;
+          };
+
+          const onMouseMove = (e) => {
+            moveAt(e.pageX, e.pageY);
+          };
+
+          document.addEventListener("mousemove", onMouseMove);
+
+          const onMouseUp = () => {
+            document.removeEventListener("mousemove", onMouseMove);
+            document.removeEventListener("mouseup", onMouseUp);
+            if (currentBox) {
+              savePosition();
+              currentBox = null;
+            }
+          };
+
+          document.addEventListener("mouseup", onMouseUp);
+        });
+
+        box.ondragstart = () => {
+          return false;
+        };
+
+        // Save the position of the new box
+        savePosition();
+      };
+
+      // Load existing boxes and their positions
+      document.querySelectorAll(".box").forEach((box) => {
+        // Set initial locked state
+        if (isLocked) {
+          box.classList.add("locked");
+        }
+
+        box.addEventListener("mousedown", (e) => {
+          if (isLocked) return;
+          e.preventDefault();
+
+          currentBox = box;
+          const boxRect = box.getBoundingClientRect();
+          shiftX = e.clientX - boxRect.left;
+          shiftY = e.clientY - boxRect.top;
+
+          const moveAt = (pageX, pageY) => {
+            const containerRect = container.getBoundingClientRect();
+            const boxWidth = 12;
+            const boxHeight = 12;
+
+            // Calculate new position
+            let newLeft = pageX - shiftX;
+            let newTop = pageY - shiftY;
+
+            // Constrain box within container boundaries
+            newLeft = Math.max(
+              containerRect.left,
+              Math.min(containerRect.right - boxWidth, newLeft)
+            );
+            newTop = Math.max(
+              containerRect.top,
+              Math.min(containerRect.bottom - boxHeight, newTop)
+            );
+
+            // Adjust for container offset
+            newLeft -= containerRect.left;
+            newTop -= containerRect.top;
+
+            box.style.left = `${newLeft}px`;
+            box.style.top = `${newTop}px`;
+          };
+
+          const onMouseMove = (e) => {
+            moveAt(e.pageX, e.pageY);
+          };
+
+          document.addEventListener("mousemove", onMouseMove);
+
+          const onMouseUp = () => {
+            document.removeEventListener("mousemove", onMouseMove);
+            document.removeEventListener("mouseup", onMouseUp);
+            if (currentBox) {
+              savePosition();
+              currentBox = null;
+            }
+          };
+
+          document.addEventListener("mouseup", onMouseUp);
+        });
+
+        box.ondragstart = () => {
+          return false;
+        };
+      });
+
+      // Toggle button click event
+      toggleButton.addEventListener("click", () => {
+        isLocked = !isLocked;
+        toggleButton.textContent = isLocked ? "Unlock" : "Lock";
+        document.querySelectorAll(".box").forEach((box) => {
+          box.classList.toggle("locked", isLocked);
+        });
+      });
+
+      function resetPositions() {
+        const boxes = document.querySelectorAll('.box');
+        const positions = {};
+
+        boxes.forEach(box => {
+        // Check if the element is visible
+        if (window.getComputedStyle(box).display !== 'none') {
+            const id = box.getAttribute("data-content");
+            // Reset position to '-100px'
+            box.style.top = '-100px';
+            box.style.left = '-100px';
+
+            // Collect the new positions
+            const top = box.style.top;
+            const left = box.style.left;
+            positions[id] = { top, left };
+        }
+    });
+
+        fetch('/reset', {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/json'
+            },
+            body: JSON.stringify(positions)
+        })
+        .then(response => response.json())
+        .then(data => {
+            console.log('Success:', data);
+            if (data.success) {
+              location.reload();
+            }
+        })
+        .catch((error) => {
+            console.error('Error:', error);
+        });
+      
+    }
+    
+    </script>
+    <script>
+      var modal = document.getElementById("myModal");
+      var modal2 = document.getElementById("myModal2");
+      var modal3 = document.getElementById("myModal3");
+      var modal4 = document.getElementById("myModal4");
+      // Get the button that opens the modal
+      var btn = document.getElementById("myBtn");
+      var btn2 = document.getElementById("myBtn2");
+      var btn3 = document.getElementById("myBtn3");
+      var btn4 = document.getElementById("myBtn4");
+      // Get the <span> element that closes the modal
+      var span = document.getElementsByClassName("close")[0];
+      var span2 = document.getElementsByClassName("close2")[0];
+      var span3 = document.getElementsByClassName("close3")[0];
+      var span4 = document.getElementsByClassName("close4")[0];
+
+      // When the user clicks the button, open the modal
+      btn.onclick = function () {
+        modal.style.display = "block";
+      };
+      btn2.onclick = function () {
+        modal2.style.display = "block";
+      };
+      btn3.onclick = function () {
+        modal3.style.display = "block";
+      };
+      btn4.onclick = function () {
+        modal4.style.display = "block";
+      };
+
+      // When the user clicks on <span> (x), close the modal
+      span.onclick = function () {
+        modal.style.display = "none";
+      };
+      span2.onclick = function () {
+        modal2.style.display = "none";
+      };
+      span3.onclick = function () {
+        modal3.style.display = "none";
+      };
+      span4.onclick = function () {
+        modal4.style.display = "none";
+      };
+      // When the user clicks anywhere outside of the modal, close it
+      window.onclick = function (event) {
+        if (event.target == modal) {
+          modal.style.display = "none";
+          modal2.style.display = "none";
+          modal3.style.display = "none";
+        }
+        if (event.target == modal2) {
+          modal.style.display = "none";
+          modal2.style.display = "none";
+        }
+        if (event.target == modal3) {
+          modal3.style.display = "none";
+          modal2.style.display = "none";
+        }
+        if (event.target == modal4) {
+          modal4.style.display = "none";
+          modal2.style.display = "none";
+        }
+      };
+      
+    </script>
+    <script>
+      document.addEventListener('DOMContentLoaded', () => {
+          const boxes = document.querySelectorAll('.box');
+          boxes.forEach(box => {
+              box.addEventListener('dblclick', function() {
+                  if (this.classList.contains('locked')) {
+                      // If box is locked, open RTSP stream
+                      const boxId = this.getAttribute('data-content');
+                      const newWindow = window.open(`/stream/${boxId}`, '_blank', 'width=800,height=600');
+                    }
+
+              });
+          });
+      });
+      const variables = [
+            "ปรับสภาพน้ำ",
+            "ปรุง",
+            "ท้ายไลน์",
+            "ผลิตภัณฑ์",
+            "กลั่น",
+            "หมักส่า",
+            "บรรจุ",
+            "ธุรการ",
+            "สิ่งแวดล้อม"
+        ];
+
+        // Create buttons dynamically
+        const activeFilters = new Set(); // Use a Set to track active filters
+        let firstClick = true; // Track if it's the first click
+
+        // Create filter buttons dynamically
+        const buttonContainer = document.getElementById('buttonContainer');
+        variables.forEach(varName => {
+            const button = document.createElement('button');
+            button.textContent = `${varName}`;
+            button.classList.add('active'); // Set all buttons as active by default
+            button.addEventListener('click', () => toggleFilter(varName, button));
+            buttonContainer.appendChild(button);
+        });
+
+        // Toggle filters
+        function toggleFilter(filterText, button) {
+            if (firstClick) {
+                // Remove active class from all buttons
+                const buttons = document.querySelectorAll('#buttonContainer button');
+                buttons.forEach(btn => btn.classList.remove('active'));
+                
+                // Set the clicked button as active
+                button.classList.add('active');
+                
+                // Clear previous filters and set new one
+                activeFilters.clear();
+                activeFilters.add(filterText);
+                
+                firstClick = false;
+            } else {
+                if (activeFilters.has(filterText)) {
+                    activeFilters.delete(filterText);
+                    button.classList.remove('active');
+                } else {
+                    activeFilters.add(filterText);
+                    button.classList.add('active');
+                }
+            }
+            filterBoxes();
+        }
+
+        // Filter function
+        function filterBoxes() {
+            const boxes = document.querySelectorAll('.box');
+            boxes.forEach(box => {
+                const dataContent = box.getAttribute('data-content');
+                const matches = Array.from(activeFilters).some(filterText => dataContent.includes(filterText));
+                box.style.display = matches ? 'inline-block' : 'none';
+            });
+        }
+  </script>
+  
+    {%endblock%}
+  </body>
+</html>

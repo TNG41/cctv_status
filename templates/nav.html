@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{% block title %}{% endblock %}</title>
+    <link rel="stylesheet" href="/static/css/style.css" />
+    <style>
+      
+
+      .neon-navbar {
+        display: flex;
+        justify-content: flex-end;
+        background-color: #333;
+        padding: 10px 0;
+        width: 100%;
+        background-image: linear-gradient(
+          to right,
+          #1b2c19,
+          #3d5e39,
+          #1b2c19
+        ); /* Gradient Background */
+        background-clip: padding-box;
+        position: relative;
+      }
+
+      .neon-navbar ul {
+        list-style-type: none;
+        margin: 0;
+        padding: 0;
+        display: flex;
+      }
+
+      .neon-navbar ul li {
+        margin: 0 15px;
+      }
+
+      .neon-navbar ul li a {
+        text-decoration: none;
+        color: #fff;
+        font-size: 18px;
+        font-weight: bold;
+        position: relative;
+        display: inline-block;
+        padding: 5px 0;
+        transition: color 0.3s ease-in-out;
+      }
+
+      .neon-navbar ul li a::before,
+      .neon-navbar ul li a::after {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 50%;
+        width: 0;
+        height: 100%;
+        border-bottom: 2px solid #5bfa56;
+        transition: width 0.3s ease-in-out, left 0.3s ease-in-out;
+      }
+
+      .neon-navbar ul li a::after {
+        border-bottom: 2px solid #5bfa56;
+      }
+
+      .neon-navbar ul li a:hover::before,
+      .neon-navbar ul li a:hover::after {
+        width: 100%;
+        left: 0;
+      }
+
+      .neon-navbar ul li a:hover {
+        color: #5bfa56;
+        text-shadow: 0 0 5px #5bfa56, 0 0 10px #5bfa56, 0 0 20px #5bfa56,
+          0 0 40px #5bfa56;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <nav class="neon-navbar">
+        <ul>
+          <li><a href="/">Refresh</a></li>
+          <li><a id="myBtn4">Change Domain</a></li>
+          <li><a id="myBtn2">Add/Delete Cameras</a></li>
+          <li><a id="myBtn">Change ID/Password</a></li>
+          <li><a href="/logout">Logout</a></li>
+          <li></li>
+        </ul>
+      </nav>
+      <div class="timer-container">
+        <div class="timer-bar"></div>
+      </div>
+    </header>
+
+    <main>{% block content %}{% endblock %}</main>
+  </body>
+</html>

@@ -1,0 +1,6 @@
+[
+    {
+        "username": "bkdadmin",
+        "password": "scrypt:32768:8:1$HeuNQAuUhhD1tgwH$ebd7bd52fd57c0d461e6ae821493730bb682c257840521fe56d94f9581ed129260bf3d4ac327a91c76b94cdbf5148799eb9eb567c833c4bf995823a6643ce2f0"
+    }
+]

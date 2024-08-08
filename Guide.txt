@@ -1,0 +1,4 @@
+1. ลง Python https://www.python.org/downloads/
+  เลือก Customize installation ติ้กทุกอัน กด Next
+2. เปิดไฟล์ Setup รอจนขึ้น Press any key to continue... กดปิด
+3. เปิดไฟล์ Start

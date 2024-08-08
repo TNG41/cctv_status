@@ -1,0 +1,32 @@
+<html lang="en-US">
+  <head>
+    <meta charset="utf-8" />
+    <title>Login</title>
+
+    <link rel="stylesheet" href="/static/css/style.css" />
+    <style></style>
+    <script>
+      function showAlert() {
+        const params = new URLSearchParams(window.location.search);
+        if (params.has("alert")) {
+          alert(params.get("alert"));
+        }
+      }
+
+      // Call the function when the page loads
+      window.onload = showAlert;
+    </script>
+  </head>
+  <div id="login">
+    <h1>CCTV Status</h1>
+    <form name="form-login" method="POST" action="{{ url_for('login') }}">
+      <span class="fontawesome-user">ID</span>
+      <input type="text" id="user" name="user" placeholder="Username" />
+
+      <span class="fontawesome-lock">PW</span>
+      <input type="password" id="pass" name="pass" placeholder="Password" />
+
+      <input type="submit" value="Login" />
+    </form>
+  </div>
+</html>

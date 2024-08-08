@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/static/css/style.css">
+    <style>
+    img {
+        
+        width: 100%;
+        height: 100%;
+    }
+    </style>
+</head>
+<body >
+    <img src="{{url_for('video_feed', box_id=box_id)}}" alt="RTSP Stream">
+
+    
+    <script>
+        // Resize browser window
+        window.resizeTo(1080,780);  // Width: 800px, Height: 600px
+        
+    </script>
+</body>
+</html>
