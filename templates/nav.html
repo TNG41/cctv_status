@@ -6,11 +6,22 @@
     <title>{% block title %}{% endblock %}</title>
     <link rel="stylesheet" href="/static/css/style.css" />
     <style>
-      
+      .navbar-left, .navbar-right {
+          display: flex;
+          align-items: center; /* Center items vertically */
+      }
 
+      .navbar-left {
+          justify-content: flex-start; /* Align content to the left */
+      }
+
+      .navbar-right {
+          justify-content: flex-end; /* Align content to the right */
+      }
       .neon-navbar {
         display: flex;
-        justify-content: flex-end;
+        justify-content: space-between; /* Distribute space between left and right content */
+        align-items: center;
         background-color: #333;
         padding: 10px 0;
         width: 100%;
@@ -78,14 +89,42 @@
   <body>
     <header>
       <nav class="neon-navbar">
+        <div class="navbar-left">
         <ul>
+          <li>
+            <a
+              href="{{ url_for('toggle_notifications') }}"
+              {%
+              if
+              notifications_enabled
+              %}
+              {%else%}
+              style="
+                color: #ff0000;
+                text-shadow: 0 0 5px #ff0000, 0 0 10px #ff0000, 0 0 20px #ff0000,
+                  0 0 40px #ff0000;
+                text-align: center;
+              "
+              {%endif%}
+              >Notification : {{ 'Enabled' if notifications_enabled else
+              'Disabled' }}</a
+            >
+          </li>
+          <li><a href="/qrpage">QRCODE</a></li>
+        </ul>
+      </div>
+      <div class="navbar-right">
+        <ul>
+          
+          
           <li><a href="/">Refresh</a></li>
-          <li><a id="myBtn4">Change Domain</a></li>
+          <li><a id="myBtn4">Add Domain</a></li>
           <li><a id="myBtn2">Add/Delete Cameras</a></li>
           <li><a id="myBtn">Change ID/Password</a></li>
           <li><a href="/logout">Logout</a></li>
           <li></li>
         </ul>
+      </div>
       </nav>
       <div class="timer-container">
         <div class="timer-bar"></div>

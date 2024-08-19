@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/static/css/style.css">
+    <title>Delete Cameras</title>
+    <style>
+        .styled-checkbox {
+            display: none;
+        }
+
+        .styled-checkbox{
+            display: inline-block;
+            width: 20px;
+            height: 20px;
+            background-color: #f0f0f0;
+            border: 2px solid #ccc;
+            border-radius: 4px;
+            cursor: pointer;
+            vertical-align: middle;
+        }
+
+        .styled-checkbox:checked{
+            background-color: #007bff;
+            border-color: #007bff;
+            background-image: url('data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgMTIgMTIiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgd2lkdGg9IjE2IiBoZWlnaHQ9IjE2Ij48cGF0aCBkPSJNMTAgM0w1IDguNSA0IDEwbC0zLTNsMS0xIDEgMUw1IDYgOS4wMzggMkwxMCAzeiIgZmlsbD0iI2ZmZiIgLz48L3N2Zz4=');
+            background-repeat: no-repeat;
+            background-position: center;
+        }
+    </style>
+</head>
+<body>
+    <div id="login">
+    <h1>Delete Cameras</h1>
+    <form method="POST" action="{{ url_for('delete_camera') }}">
+        {% for cam in config %}
+            <input type="checkbox" name="cameras" value="{{ cam.name }}_{{ cam.port }}_{{ cam.channel }}"class="styled-checkbox">
+            NVR Sec.: {{ cam.name }}, Channel: {{ cam.channel }}<br>
+        {% endfor %}
+        <button type="submit">Delete Selected Cameras</button>
+    </form>
+    <a href="{{ url_for('index') }}">Back to Status</a>
+</div>
+</body>
+</html>

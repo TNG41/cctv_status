@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/static/css/style.css">
+    <title>Add Camera</title>
+    <style>
+        .status-indicator {
+            display: inline-block;
+            width: 20px;
+            height: 20px;
+            border-radius: 50%;
+            margin-right: 10px;
+        }
+        .online {
+            background-color: green;
+        }
+        .offline {
+            background-color: red;
+        }
+        
+    </style>
+    <script>
+        function fetchStatus() {
+            fetch('/status')
+                .then(response => response.json())
+                .then(data => {
+                    let statusDiv = document.getElementById('camera-status');
+                    statusDiv.innerHTML = '';
+                    for (let key in data) {
+                        let status = data[key];
+                        let statusClass = status === 'online' ? 'online' : 'offline';
+                        let p = document.createElement('p');
+                        let span = document.createElement('span');
+                        span.className = `status-indicator ${statusClass}`;
+                        p.textContent = `${key.replace(/_/g, ' ')}: `;
+                        p.appendChild(span);
+                        p.appendChild(document.createTextNode(status));
+                        statusDiv.appendChild(p);
+                    }
+                });
+        }
+
+        setInterval(fetchStatus, 600000);  // Refresh every 10 seconds
+        window.onload = fetchStatus;
+    </script>
+</head>
+<body>
+    <div id="login" style="margin:50px 200px 50px 250px ;display: inline-flex;">
+        <div id="box">
+    <h1>Camera Status</h1>
+    <div id="camera-status"></div>
+</div></div>
+    <div id="login" style="width: 250px;display: inline-flex; flex-direction: column;">
+    <h1>Add Camera</h1>
+    <form method="POST" action="{{ url_for('add_camera') }}" style="width: 259px;">
+        <span class="fontawesome-user" style="width: 80px;">NVR</span>
+        <input type="text" id="name" name="name" required style="width: 54%;"><br>
+        <span class="fontawesome-user" style="width: 80px">Port</span>
+        <input type="text" id="port" name="port" required style="width: 54%;"><br>
+        <span class="fontawesome-user" style="width: 80px">Channel</span>
+        <input type="text" id="channel" name="channel" required style="width: 54%;"><br>
+        
+        <input type="submit" value="Submit">
+        <div style="flex-direction: row;">
+            <a href="{{ url_for('index') }}" style="display: inline-flex;max-width:fit-content ;">Back</a>
+            <a href="{{ url_for('delete_camera') }}" style="display: inline-flex;max-width:fit-content ;float: inline-end;">Delete</a>
+        </div>
+    </form>
+    
+</div>
+    
+</body>
+</html>

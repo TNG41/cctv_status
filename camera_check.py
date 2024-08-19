@@ -23,6 +23,7 @@ def check_camera_online(rtsp_url, timeout=10):
             cap.release()
             
             return False
+            
         
         start_time = time.time()
         while True:
@@ -80,17 +81,19 @@ def check_all_cameras():
     config = load_config()
     status = {}
     conf = load_conf()
-    dm = load_dm()
+   
+    with open('camera_status.json', 'r', encoding='utf-8') as f:
+        line = json.load(f)
     
     for nvr in config:
         nvr_ip = nvr["port"]
         channels = nvr["channel"] if isinstance(nvr["channel"], list) else [nvr["channel"]]
         for channel in channels:
             nvr_n = nvr["name"]
-            
+            dm = nvr["dm"]
             rtsp_url = f"rtsp://{dm}:{nvr_ip}/Streaming/channels/{channel}01"
             camera_key = f"Section_{nvr_n}_Channel_{channel}"
-            
+            print(rtsp_url)
             if check_camera_online(rtsp_url):
                 camera_status = "Online"
                 rtsp = rtsp_url
@@ -122,9 +125,10 @@ def check_all_cameras():
                     status[camera_key]['top'] = "-100px"
                     status[camera_key]['rtsp'] = rtsp
                     
-
-                if status[camera_key]['status'] != conf[camera_key]['status']:
-                    send_line_notify(f"🔥Camera {channel} on NVR {nvr_n} is offline🔥")
+                if line.get("notifications_enabled", True):
+                    if status[camera_key]['status'] != conf[camera_key]['status']:
+                        logging.warning(f"🔥Camera {channel} on NVR {nvr_n} is offline🔥")
+                        #send_line_notify(f"🔥Camera {channel} on NVR {nvr_n} is offline🔥")
 
                     
     return status

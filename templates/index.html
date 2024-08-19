@@ -251,6 +251,18 @@
               required
               style="width: 260px"
             /><br />
+            <span class="span1">Domain</span>
+            <select class="input1"
+            type="text"
+            id="dm" name="dm"
+            required
+            style="width: 280px">
+            {% for dm in dm['domain'] %}
+            {% set domain_part = dm.split('@')[-1] %}
+            <option value="{{ domain_part }}">{{ domain_part }}</option>
+            {% endfor %}
+        </select>
+            <br />
             <span class="span1">Port</span>
             <input
               class="input1"
@@ -311,7 +323,7 @@
           >
           <span class="span1" style="width: 50%;">New Domain:</span>
           <input
-          class="input1" name="text" style="width: 100%;" placeholder="username:password@domain/IP">
+          class="input1" name="text" style="width: 100%;" placeholder="username:password@domain/IP" autocomplete="off">
         <button type="submit">Submit</button>
           </form>
         </div>
@@ -729,6 +741,7 @@
     <script>
       document.addEventListener('DOMContentLoaded', () => {
           const boxes = document.querySelectorAll('.box');
+          const trs = document.querySelectorAll('.tr');
           boxes.forEach(box => {
               box.addEventListener('dblclick', function() {
                   if (this.classList.contains('locked')) {
@@ -736,6 +749,16 @@
                       const boxId = this.getAttribute('data-content');
                       const newWindow = window.open(`/stream/${boxId}`, '_blank', 'width=800,height=600');
                     }
+
+              });
+          });
+          trs.forEach(tr => {
+              tr.addEventListener('dblclick', function() {
+                  
+                      // If box is locked, open RTSP stream
+                      const trid = this.getAttribute('data-content');
+                      const newWindow = window.open(`/stream/${trid}`, '_blank', 'width=800,height=600');
+                    
 
               });
           });
@@ -800,6 +823,47 @@
                 const dataContent = box.getAttribute('data-content');
                 const matches = Array.from(activeFilters).some(filterText => dataContent.includes(filterText));
                 box.style.display = matches ? 'inline-block' : 'none';
+            });
+        }
+        function uploadFile(event) {
+            event.preventDefault(); // Prevent the default form submission
+
+            var formData = new FormData(document.getElementById('qrgen'));
+
+            fetch('/qrgen', {
+                method: 'POST',
+                body: formData
+            })
+            .then(response => {
+                if (response.ok) {
+                    // Check for custom success header
+                    if (response.headers.get('X-Success') === 'true') {
+                        return response.blob(); // Get the file as a Blob
+                    } else {
+                        throw new Error('Upload failed');
+                    }
+                } else {
+                    throw new Error('Network response was not ok.');
+                }
+            })
+            .then(blob => {
+                var filename = prompt('Enter a name','QR_gen.xlsx')
+                if (filename){
+                  var url = window.URL.createObjectURL(blob);
+                  var a = document.createElement('a');
+                a.href = url;
+                a.download = filename;
+                document.body.appendChild(a);
+                a.click();
+                a.remove();
+                document.getElementById('message').textContent = 'File uploaded and processed successfully!';
+              } else {
+                document.getElementById('message').textContent = ' Canceled'
+              }
+            })
+            .catch(error => {
+                console.error('There has been a problem with your fetch operation:', error);
+                document.getElementById('message').textContent = 'An error occurred while processing your request.';
             });
         }
   </script>

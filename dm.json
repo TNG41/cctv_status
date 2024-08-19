@@ -1,3 +1,6 @@
 {
-    "domain": "admin:p@ssw0rd@bangyikhan.ddns.net"
+    "domain": [
+        "@",
+        "admin:p@ssw0rd@surabangyikhan2.ddns.net"
+    ]
 }
