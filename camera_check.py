@@ -128,7 +128,7 @@ def check_all_cameras():
                 if line.get("notifications_enabled", True):
                     if status[camera_key]['status'] != conf[camera_key]['status']:
                         logging.warning(f"🔥Camera {channel} on NVR {nvr_n} is offline🔥")
-                        #send_line_notify(f"🔥Camera {channel} on NVR {nvr_n} is offline🔥")
+                        send_line_notify(f"🔥Camera {channel} on NVR {nvr_n} is offline🔥")
 
                     
     return status
