@@ -93,8 +93,8 @@ def reset():
 
 @app.route('/')
 def index():
-    if 'username' not in session:
-        return redirect(url_for('login'))
+    # if 'username' not in session:
+    #     return redirect(url_for('login'))
     boxes = load_config()
     users = load_users()
     config = load_conf()

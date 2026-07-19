@@ -597,7 +597,7 @@
 2024-08-09 21:53:13,253 - WARNING - Camera 7 on NVR ผลิตภัณฑ์ Port 1034 is offline
 2024-08-09 21:53:13,310 - WARNING - Camera 9 on NVR ผลิตภัณฑ์ Port 1034 is offline
 2024-08-09 21:53:13,354 - WARNING - Camera 10 on NVR ผลิตภัณฑ์ Port 1034 is offline
-2024-08-09 21:54:08,855 - WARNING - Timeout reached while checking camera rtsp://admin:p@ssw0rd@surabangyikhan2.ddns.net:1035/Streaming/channels/601.
+2024-08-09 21:54:08,855 - WARNING - Timeout reached while checking camera ****:1035/Streaming/channels/601.
 2024-08-09 21:54:08,859 - WARNING - Camera 6 on NVR กลั่น Port 1035 is offline
 2024-08-09 21:54:15,774 - WARNING - Camera 13 on NVR กลั่น Port 1035 is offline
 2024-08-09 22:05:50,815 - WARNING - Camera 7 on NVR ปรับสภาพน้ำ Port 1030 is offline
@@ -620,7 +620,7 @@
 2024-08-09 22:07:02,090 - WARNING - Camera 7 on NVR ผลิตภัณฑ์ Port 1034 is offline
 2024-08-09 22:07:02,124 - WARNING - Camera 9 on NVR ผลิตภัณฑ์ Port 1034 is offline
 2024-08-09 22:07:02,182 - WARNING - Camera 10 on NVR ผลิตภัณฑ์ Port 1034 is offline
-2024-08-09 22:07:58,499 - WARNING - Timeout reached while checking camera rtsp://admin:p@ssw0rd@surabangyikhan2.ddns.net:1035/Streaming/channels/601.
+2024-08-09 22:07:58,499 - WARNING - Timeout reached while checking camera ****:1035/Streaming/channels/601.
 2024-08-09 22:07:58,505 - WARNING - Camera 6 on NVR กลั่น Port 1035 is offline
 2024-08-09 22:08:05,672 - WARNING - Camera 13 on NVR กลั่น Port 1035 is offline
 2024-08-09 22:19:44,566 - WARNING - Camera 7 on NVR ปรับสภาพน้ำ Port 1030 is offline
@@ -702,13 +702,13 @@
 2024-08-19 09:50:47,903 - WARNING - Camera 7 on NVR ปรับสภาพน้ำ Port 1030 is offline
 2024-08-19 09:50:53,263 - WARNING - Camera 1 on NVR ปรุง Port 1032 is offline
 2024-08-19 09:51:53,905 - WARNING - Camera 13 on NVR ปรุง Port 1032 is offline
-2024-08-19 09:53:44,570 - WARNING - Timeout reached while checking camera rtsp://admin:p@ssw0rd@surabangyikhan2.ddns.net:1035/Streaming/channels/601.
+2024-08-19 09:53:44,570 - WARNING - Timeout reached while checking camera ****:1035/Streaming/channels/601.
 2024-08-19 09:53:44,578 - WARNING - Camera 6 on NVR กลั่น Port 1035 is offline
 2024-08-19 09:53:51,433 - WARNING - Camera 13 on NVR กลั่น Port 1035 is offline
 2024-08-19 10:05:36,484 - WARNING - Camera 7 on NVR ปรับสภาพน้ำ Port 1030 is offline
 2024-08-19 10:05:41,312 - WARNING - Camera 1 on NVR ปรุง Port 1032 is offline
 2024-08-19 10:06:44,782 - WARNING - Camera 13 on NVR ปรุง Port 1032 is offline
-2024-08-19 10:08:34,520 - WARNING - Timeout reached while checking camera rtsp://admin:p@ssw0rd@surabangyikhan2.ddns.net:1035/Streaming/channels/601.
+2024-08-19 10:08:34,520 - WARNING - Timeout reached while checking camera ****:1035/Streaming/channels/601.
 2024-08-19 10:08:34,559 - WARNING - Camera 6 on NVR กลั่น Port 1035 is offline
 2024-08-19 10:08:41,101 - WARNING - Camera 13 on NVR กลั่น Port 1035 is offline
 2024-08-19 10:20:20,190 - WARNING - Camera 7 on NVR ปรับสภาพน้ำ Port 1030 is offline
@@ -718,14 +718,14 @@
 2024-08-19 10:34:43,910 - WARNING - Camera 7 on NVR ปรับสภาพน้ำ Port 1030 is offline
 2024-08-19 10:34:49,328 - WARNING - Camera 1 on NVR ปรุง Port 1032 is offline
 2024-08-19 10:35:53,740 - WARNING - Camera 13 on NVR ปรุง Port 1032 is offline
-2024-08-19 10:37:19,299 - WARNING - Timeout reached while checking camera rtsp://admin:p@ssw0rd@surabangyikhan2.ddns.net:1035/Streaming/channels/601.
+2024-08-19 10:37:19,299 - WARNING - Timeout reached while checking camera ****:1035/Streaming/channels/601.
 2024-08-19 10:37:19,301 - WARNING - Camera 6 on NVR กลั่น Port 1035 is offline
 2024-08-19 10:37:19,301 - WARNING - 🔥Camera 6 on NVR กลั่น is offline🔥
 2024-08-19 10:37:25,999 - WARNING - Camera 13 on NVR กลั่น Port 1035 is offline
 2024-08-19 10:49:05,706 - WARNING - Camera 7 on NVR ปรับสภาพน้ำ Port 1030 is offline
 2024-08-19 10:49:11,298 - WARNING - Camera 1 on NVR ปรุง Port 1032 is offline
 2024-08-19 10:50:09,826 - WARNING - Camera 13 on NVR ปรุง Port 1032 is offline
-2024-08-19 10:52:00,052 - WARNING - Timeout reached while checking camera rtsp://admin:p@ssw0rd@surabangyikhan2.ddns.net:1035/Streaming/channels/601.
+2024-08-19 10:52:00,052 - WARNING - Timeout reached while checking camera ****:1035/Streaming/channels/601.
 2024-08-19 10:52:00,055 - WARNING - Camera 6 on NVR กลั่น Port 1035 is offline
 2024-08-19 10:52:06,807 - WARNING - Camera 13 on NVR กลั่น Port 1035 is offline
 2024-08-19 11:03:54,174 - WARNING - Camera 7 on NVR ปรับสภาพน้ำ Port 1030 is offline
@@ -736,7 +736,7 @@
 2024-08-19 11:17:48,623 - WARNING - Camera 7 on NVR ปรับสภาพน้ำ Port 1030 is offline
 2024-08-19 11:17:53,333 - WARNING - Camera 1 on NVR ปรุง Port 1032 is offline
 2024-08-19 11:18:53,156 - WARNING - Camera 13 on NVR ปรุง Port 1032 is offline
-2024-08-19 11:20:34,157 - WARNING - Timeout reached while checking camera rtsp://admin:p@ssw0rd@surabangyikhan2.ddns.net:1035/Streaming/channels/601.
+2024-08-19 11:20:34,157 - WARNING - Timeout reached while checking camera ****:1035/Streaming/channels/601.
 2024-08-19 11:20:34,162 - WARNING - Camera 6 on NVR กลั่น Port 1035 is offline
 2024-08-19 11:20:40,874 - WARNING - Camera 13 on NVR กลั่น Port 1035 is offline
 2024-08-19 11:32:23,933 - WARNING - Camera 7 on NVR ปรับสภาพน้ำ Port 1030 is offline
@@ -764,7 +764,7 @@
 2024-08-19 12:42:54,684 - WARNING - Camera 7 on NVR ปรับสภาพน้ำ Port 1030 is offline
 2024-08-19 12:42:59,383 - WARNING - Camera 1 on NVR ปรุง Port 1032 is offline
 2024-08-19 12:44:01,193 - WARNING - Camera 13 on NVR ปรุง Port 1032 is offline
-2024-08-19 12:45:28,996 - WARNING - Timeout reached while checking camera rtsp://admin:p@ssw0rd@surabangyikhan2.ddns.net:1035/Streaming/channels/601.
+2024-08-19 12:45:28,996 - WARNING - Timeout reached while checking camera ****:1035/Streaming/channels/601.
 2024-08-19 12:45:29,001 - WARNING - Camera 6 on NVR กลั่น Port 1035 is offline
 2024-08-19 12:45:35,784 - WARNING - Camera 13 on NVR กลั่น Port 1035 is offline
 2024-08-19 12:57:24,272 - WARNING - Camera 7 on NVR ปรับสภาพน้ำ Port 1030 is offline
@@ -774,7 +774,7 @@
 2024-08-19 13:11:30,681 - WARNING - Camera 7 on NVR ปรับสภาพน้ำ Port 1030 is offline
 2024-08-19 13:11:35,420 - WARNING - Camera 1 on NVR ปรุง Port 1032 is offline
 2024-08-19 13:12:33,691 - WARNING - Camera 13 on NVR ปรุง Port 1032 is offline
-2024-08-19 13:14:24,424 - WARNING - Timeout reached while checking camera rtsp://admin:p@ssw0rd@surabangyikhan2.ddns.net:1035/Streaming/channels/601.
+2024-08-19 13:14:24,424 - WARNING - Timeout reached while checking camera ****:1035/Streaming/channels/601.
 2024-08-19 13:14:24,427 - WARNING - Camera 6 on NVR กลั่น Port 1035 is offline
 2024-08-19 13:14:24,428 - WARNING - 🔥Camera 6 on NVR กลั่น is offline🔥
 2024-08-19 13:14:31,110 - WARNING - Camera 13 on NVR กลั่น Port 1035 is offline
@@ -1089,7 +1089,7 @@
 2024-08-19 14:28:44,967 - WARNING - Camera 7 on NVR ปรับสภาพน้ำ Port 1030 is offline
 2024-08-19 14:28:49,463 - WARNING - Camera 1 on NVR ปรุง Port 1032 is offline
 2024-08-19 14:29:48,244 - WARNING - Camera 13 on NVR ปรุง Port 1032 is offline
-2024-08-19 14:31:15,224 - WARNING - Timeout reached while checking camera rtsp://admin:p@ssw0rd@surabangyikhan2.ddns.net:1035/Streaming/channels/601.
+2024-08-19 14:31:15,224 - WARNING - Timeout reached while checking camera ****:1035/Streaming/channels/601.
 2024-08-19 14:31:15,231 - WARNING - Camera 6 on NVR กลั่น Port 1035 is offline
 2024-08-19 14:31:22,034 - WARNING - Camera 13 on NVR กลั่น Port 1035 is offline
 2024-08-19 14:32:00,746 - WARNING - Camera 7 on NVR ปรับสภาพน้ำ Port 1030 is offline
@@ -1103,7 +1103,7 @@
 2024-08-19 15:00:32,396 - WARNING - Camera 7 on NVR ปรับสภาพน้ำ Port 1030 is offline
 2024-08-19 15:00:37,482 - WARNING - Camera 1 on NVR ปรุง Port 1032 is offline
 2024-08-19 15:01:39,067 - WARNING - Camera 13 on NVR ปรุง Port 1032 is offline
-2024-08-19 15:03:09,901 - WARNING - Timeout reached while checking camera rtsp://admin:p@ssw0rd@surabangyikhan2.ddns.net:1035/Streaming/channels/601.
+2024-08-19 15:03:09,901 - WARNING - Timeout reached while checking camera ****:1035/Streaming/channels/601.
 2024-08-19 15:03:09,904 - WARNING - Camera 6 on NVR กลั่น Port 1035 is offline
 2024-08-19 15:03:09,904 - WARNING - 🔥Camera 6 on NVR กลั่น is offline🔥
 2024-08-19 15:03:16,573 - WARNING - Camera 13 on NVR กลั่น Port 1035 is offline
